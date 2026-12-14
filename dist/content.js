@@ -5,9 +5,9 @@ window.REVIEW = {
   "schedule": "Wednesdays / 12–1 PM / Pfizer Commons",
   "question": "What does a design practice look like?",
   "intro": [
-    "Two weeks into the semester, the department assigned a graduate assistant to organize the Professional Practice Series for the Graduate Communication Design program. The series, which formed the graduate assistantship, offered a way to connect students with the wider design community and strengthen the program’s ties to New York City.",
-    "Beginning September 23, guests joined students every Wednesday to share their work and discuss their practice. Open to the entire graduate program, the series brought together independent designers and artists alongside practitioners working in studios and cultural institutions.",
-    "These gatherings took the form of open conversations rather than formal lectures, giving students space to ask how guests develop their work, how their practices have changed over time and what working as a designer can look like beyond school."
+    "The Professional Practice Series began two weeks into the semester as a project to bring designers, artists and publishers into conversation with fellow students. Organizing the series was the graduate assistantship: selecting guests, developing the format and designing the posters that gave each conversation a place within the series.",
+    "Beginning September 23, eight weekly gatherings brought together independent practitioners and people working in studios and cultural institutions. The selection reflected an interest in how design is practiced across different settings, from self-published books to brand strategy and institutional identities.",
+    "Open to the Graduate Communication Design program, the series made room to look at work together, ask specific questions and meet the people behind it. It was also a starting point for building ongoing relationships with the wider New York design community."
   ],
   "archiveIntro": "Eight conversations with designers, artists and publishers.",
   "conversations": [
@@ -16,9 +16,9 @@ window.REVIEW = {
       "name": "Werkplaats Typografie",
       "topic": "Publishing, invitations and collective practice",
       "description": [
-        "Their project for the fair explored the idea of an invitation. Each student had developed their own interpretation of what it means to invite someone to an exhibition. They walked us through these different approaches before the project opened to the public.",
-        "Their visit to Pratt became something of an invitation in itself. It was particularly special to be introduced to the project in such a personal way before seeing it at the fair.",
-        "It was also an opportunity to see what our peers in another graduate design program were making. Given the small size of Werkplaats Typografie, much of their work involves making decisions collectively. Seeing how they work together offered an interesting comparison to our own experience as graduate students."
+        "Their project for the fair explored the idea of an invitation. Each student shared a different interpretation of what it means to invite someone to an exhibition, offering a preview before the project opened to the public.",
+        "Opening the series with Werkplaats Typografie made it a conversation between peers. Their visit connected the work on the table to an event taking place elsewhere in the city, with the possibility of continuing that exchange at the fair.",
+        "The discussion also brought collective decision-making into focus. For a series organized around different ways of working, their small program offered a useful place to begin: how individual approaches become a shared project."
       ],
       "date": "September 23, 2026",
       "note": "",
@@ -43,9 +43,8 @@ window.REVIEW = {
       "name": "Nick Massarelli",
       "topic": "Independent publishing / Actual Source and Pharmacy Books",
       "description": [
-        "Much of our conversation centered on the independence of his publishing practice. Nick shared projects developed with people whose work he was personally interested in, offering a look at how an idea can grow into a publication through a series of relationships and collaborations.",
-        "He brought a collection of books and printed materials for students to look through. Being able to handle the publications, examine their production and ask questions about individual projects made this a particularly engaging conversation.",
-        "It was exciting to see someone develop a concept and carry it through on their own terms."
+        "Nick shared publications developed with artists, designers and friends, tracing how personal interests and working relationships can lead to a book. His independent publishing practice brought self-initiated work into the series alongside commissioned design.",
+        "The books he brought gave the conversation a clear focus. People could handle the publications, compare production choices and ask about individual projects. This was a format I wanted to carry forward: giving guests and participants something specific to look at together."
       ],
       "date": "September 30, 2026",
       "note": "",
@@ -70,9 +69,8 @@ window.REVIEW = {
       "name": "Jorge Pardo",
       "topic": "Art, design and the spaces in between",
       "description": [
-        "Our conversation focused on the development of his practice and the philosophy that connects his work. Although the forms his work takes have changed considerably over time, there is a clear continuity in how he approaches materials, objects and environments.",
-        "What I found particularly interesting was hearing him speak about the ideas behind his work and how those ideas have developed throughout his life.",
-        "His practice offered a very different perspective on what it means to make work, and on the possibility that almost anything can become art."
+        "Jorge spoke about the development of his practice and the ideas connecting his work across materials, objects and environments. The forms have changed over time, but his approach challenges fixed distinctions between art and design.",
+        "His conversation extended the scope of the series beyond familiar accounts of graphic design practice. I was interested in keeping that range within the program, making room for a discussion about how a way of thinking can sustain work across different forms over a lifetime."
       ],
       "date": "October 7, 2026",
       "note": "",
@@ -97,9 +95,8 @@ window.REVIEW = {
       "name": "Nikita Walia",
       "topic": "Creative strategy and brand building",
       "description": [
-        "This conversation offered a more direct look at the commercial side of design. We discussed how brands establish themselves, identify their audiences and develop strategies for growth.",
-        "It was interesting to hear about the work that takes place before and around the development of a visual identity, particularly when working with brands in arts and culture.",
-        "In contrast to some of our conversations with independent artists and publishers, Nikita’s presentation gave students a clearer understanding of how creative strategy operates within a commercial context."
+        "Nikita discussed how brands establish themselves, identify audiences and develop strategies for growth. The conversation focused on the work that happens before and around a visual identity, including projects in arts and culture.",
+        "Within the series, this gave commercial strategy a place alongside independent publishing and artistic practice. Bringing those approaches into the same program allowed participants to compare the different conditions under which design decisions are made."
       ],
       "date": "October 14, 2026",
       "note": "",
@@ -124,10 +121,9 @@ window.REVIEW = {
       "name": "Ruxandra Duru",
       "topic": "Color, collecting and production",
       "description": [
-        "Ruxandra brought her recently published book, Three-color Combinations, and shared the materials and color studies that informed it. Much of our conversation ended up being about production.",
-        "She spoke about working with a printer in Italy and the process of translating an extensive collection of physical color samples into a printed book. The attention given to color matching and the relationship between her original materials and the finished publication was particularly interesting.",
-        "For me, this raised questions about the designer’s involvement in production. At what point does a studio practice become a production process, and how involved should the designer or artist remain?",
-        "Her work also offered an interesting example of how fluid the relationship between art and design can be."
+        "Ruxandra brought Three-color Combinations alongside the materials and color studies that informed the book. With the samples and publication available to examine together, the conversation turned toward production.",
+        "She described working with a printer in Italy to translate physical color samples into print. Comparing the original materials with the finished book made questions of color matching and production tangible.",
+        "As a designer, I was drawn to the question of how closely to stay involved as work moves into production. As the organizer, I also saw how useful it was to have both the working materials and the finished piece in the room. They gave participants a way to ask about the decisions between the two."
       ],
       "date": "October 21, 2026",
       "note": "",
@@ -153,9 +149,9 @@ window.REVIEW = {
       "name": "Daniel Kent",
       "topic": "Designing for an evolving cultural institution / Pioneer Works",
       "description": [
-        "Daniel brought a selection of books, posters, prints and archival materials from Pioneer Works. Looking through this collection gave us an opportunity to see how the institution’s visual language has developed over time.",
-        "Pioneer Works produces programming across an unusually broad range of subjects. What interested me was how a design system could accommodate so much variation while retaining a sense of continuity.",
-        "Looking at the work together made it possible to identify some of the core ideas that connect these projects, while also seeing how much room there is for experimentation within an institutional identity."
+        "Daniel brought books, posters, prints and archival materials from Pioneer Works. Examining them together made it possible to follow the development of an institutional identity across many individual projects.",
+        "The discussion centered on a design question that also interested me in making this series: how to give different subjects their own expression while maintaining continuity across a program.",
+        "The range of material gave participants several ways into the discussion, from a particular print to the wider publishing practice. This reinforced the value of asking guests to bring work that could be handled and compared."
       ],
       "date": "October 28, 2026",
       "note": "",
@@ -180,10 +176,9 @@ window.REVIEW = {
       "name": "Asha Schechter",
       "topic": "Image, information and community / Apogee Graphics",
       "description": [
-        "Our conversation focused on the relationship between image-making, research and community. Asha spoke about the artists and ideas that inform his work, as well as the importance of the people around him.",
-        "It was interesting to see how his practice grows through references, friendships and an ongoing engagement with the work of other artists.",
-        "We also discussed the relationship between images and information, how these can be brought together, and how research can become part of the process of making work.",
-        "His presentation offered a perspective on building a practice that continues to evolve through the people, histories and ideas one encounters."
+        "Asha spoke about image-making, research and the artists and ideas that inform his work. References and friendships were part of the account of his practice, alongside the images and publications themselves.",
+        "The discussion considered how images carry information and how research becomes part of making work. It added another dimension to the series: the people and exchanges that sustain a practice over time.",
+        "That was relevant to organizing these conversations too. Bringing people together can begin a relationship that continues beyond a single presentation."
       ],
       "date": "November 4, 2026",
       "note": "",
@@ -208,9 +203,8 @@ window.REVIEW = {
       "name": "Alisha Kim Levin",
       "topic": "Research, design and community / Van Alen Institute",
       "description": [
-        "Much of our conversation centered on the role of research in Van Alen’s work. Alisha shared examples of projects and publications that demonstrated the importance of understanding a community before developing a project within it.",
-        "We spoke about listening, building relationships and the responsibility that comes with representing the people and places an institution works with.",
-        "This was one of my favorite conversations of the semester. It offered a perspective on design in which the work begins long before anything is visually developed, and in which understanding the people involved is fundamental to the outcome."
+        "Alisha shared projects and publications from Van Alen Institute, focusing on the research and relationships that precede design work. The discussion addressed listening and the responsibility of representing the people and places involved in a project.",
+        "This was one of my favorite conversations of the semester because it connected design decisions to the conditions in which they are made. It also gave me a useful way to reflect on the series itself: organizing for fellow students requires listening to what they want to discuss and making space for them to contribute."
       ],
       "date": "November 11, 2026",
       "note": "",
@@ -265,7 +259,7 @@ window.REVIEW = {
   "voices": [
     {
       "label": "Seeing design outside of school",
-      "text": "Several students spoke about how valuable it was to see the things we discuss in class being put into practice. Looking at real projects helped them understand how different aspects of design come together outside of an academic setting."
+      "text": "Several students valued seeing ideas discussed in class applied to actual projects. In conversations with me, they described how these examples helped connect different aspects of design beyond an academic setting."
     },
     {
       "label": "Looking at work together",
@@ -277,54 +271,54 @@ window.REVIEW = {
     },
     {
       "label": "What comes next?",
-      "text": "Several students expressed an interest in learning more about typography, type systems and typeface design. This is something to consider when developing next semester’s programming."
+      "text": "Several students expressed an interest in typography, type systems and typeface design. I will use this feedback to help shape the next set of invitations."
     }
   ],
   "reflections": [
     {
       "title": "Different ways of working",
       "text": [
-        "One of the things I am most proud of this semester is the range of people we were able to bring together. We saw how another graduate design program works, how an independent publishing practice develops, how artists approach their work and how design operates within commercial and cultural institutions.",
-        "The conversations with Werkplaats Typografie, Nikita Walia, Pioneer Works and Van Alen Institute were all very different from one another. I think that breadth was one of the strengths of the series. It gave us a chance to consider the many different ways we might work after graduating."
+        "I brought together practitioners whose work could open up different conversations about design. The series moved between collective publishing, independent art practice, commercial strategy and cultural institutions.",
+        "That range was a strength of the program. The conversations with Werkplaats Typografie, Nikita Walia, Pioneer Works and Van Alen Institute did not offer a single model of practice. Placing them alongside one another made their differences available to discuss."
       ]
     },
     {
       "title": "Around a table",
       "text": [
-        "Some of our best conversations happened around a table, looking through books, prints and other materials together.",
-        "Having something physical in front of us gave students a way into the conversation. They could ask about a particular image, a printing decision or how something was made. It also made the exchange between students and guests feel much more personal.",
-        "I would like to continue asking guests to bring work with them. The opportunity to sit together and look at things in person was an important part of the series."
+        "The format mattered as much as the guest list. Some of the most sustained exchanges happened around a table, with books, prints and working materials within reach.",
+        "I noticed that a physical object gave people a starting point. Questions could begin with a particular image or printing decision and develop into a wider discussion of how the work was made.",
+        "For future invitations, I want to keep asking guests to bring materials and allow enough time to look through them together. That is a practical decision about how to organize the conversation, as well as a preference for seeing design in person."
       ]
     },
     {
       "title": "Getting students involved",
       "text": [
-        "Although we established a consistent Wednesday schedule, attendance varied considerably. Much of the engagement came through conversations I had directly with students, alongside the weekly emails.",
-        "Next semester, I would like students to become more independently invested in the programming. I want them to see these conversations as opportunities to meet people whose work they are genuinely interested in, rather than something I need to convince them to attend.",
-        "Part of that will come down to listening more closely to students and curating the programming accordingly."
+        "I maintained a weekly Wednesday schedule, but a regular time did not guarantee regular attendance. Direct conversations with fellow students and the weekly emails appeared to do more to bring people into the room than posters alone.",
+        "Organizing among peers meant paying attention to competing coursework, interests and availability. The feedback about the lunchtime slot is something I need to consider alongside the choice of guests.",
+        "Next semester, I want to involve fellow students more in shaping the program. Their interest in typography is a starting point for invitations that respond to specific questions they want to explore."
       ]
     },
     {
       "title": "Making the series visible",
       "text": [
-        "Designing an individual poster for each conversation gave the events their own identity while also establishing a visual language for the series.",
-        "However, putting multiple posters up throughout Pfizer each week did not seem to be the most effective way of communicating what was happening. Most students seemed to hear about the events directly from me or through email.",
-        "Next semester, I would like to establish a central community bulletin board at Pfizer, with one poster updated each week. Rather than distributing the same information throughout the building, students would know exactly where to look for it."
+        "I designed a poster for each conversation, giving each guest a distinct treatment within a shared visual language. This was part of the design work of organizing the series: connecting the individual events and making the program recognizable.",
+        "The posters established that identity, but distributing them throughout Pfizer did not seem to be the most effective way to communicate the events. Most students appeared to hear about the series directly from me or through email.",
+        "For next semester, I propose a dedicated community bulletin board at Pfizer, with one centrally located poster updated weekly. A consistent place for announcements would make the information easier to find and give the poster system a clearer role."
       ]
     }
   ],
   "future": {
     "heading": "Beyond the studio.",
     "intro": [
-      "Having spent this semester inviting people into our space, I am excited for us to begin visiting theirs. I think being able to see where people work, meet their colleagues and understand how their studios operate will give us a fuller understanding of their practices.",
-      "Next semester, I would like to continue developing the relationship between our program and the wider New York design community, while creating more opportunities for students to connect with people whose work they are interested in."
+      "This semester I invited practitioners to bring their work into a shared space. Next semester, I want to organize visits to their workplaces, where we can meet their colleagues and see how the spaces, tools and routines support what they make.",
+      "The aim is to build on the relationships started through the series while responding to fellow students’ interests. Studio visits and conversations at Pfizer can offer different ways to meet people and discuss their work."
     ],
     "status": "Spring 2027 / Visit dates are being coordinated.",
     "items": [
       {
         "title": "Studio visits",
         "text": [
-          "The aim is to organize six studio visits throughout the spring semester, approximately every other week.",
+          "I am planning six studio visits across the spring semester, approximately every other week.",
           "Four studios have agreed to host us. Dates are still being coordinated.",
           "I would like to explore more opportunities within arts and cultural institutions. The American Museum of Natural History was specifically suggested by a student, and I am currently looking into arranging a visit."
         ],
@@ -333,40 +327,40 @@ window.REVIEW = {
       {
         "title": "Professional Practice conversations",
         "text": [
-          "Continue inviting people into Pfizer to share their work and speak with students about their practice.",
-          "I would like the selection of guests to respond more directly to students’ interests. Typography, type systems and typeface design have already come up in several conversations with students and would be a good starting point for developing the spring programming."
+          "I plan to continue inviting practitioners to Pfizer to share work and discuss how they make it.",
+          "The next set of invitations will respond more directly to fellow students’ interests, beginning with typography, type systems and typeface design."
         ],
         "status": "In development"
       },
       {
         "title": "Recruiter roundtables",
         "text": [
-          "Introduce conversations with recruiters and creative teams to help students better understand how studios hire, what they look for in portfolios and how different roles operate within the industry.",
-          "These conversations should give students an opportunity to ask direct questions about entering the professional world."
+          "I would like to organize roundtables with recruiters and creative teams about hiring, portfolios and the different roles within a studio.",
+          "The format should leave time for participants to ask specific questions about finding work and understanding what a role involves."
         ],
         "status": "In development"
       },
       {
         "title": "Internship connections",
         "text": [
-          "Continue developing relationships with studios and cultural institutions that may be interested in working with graduate students.",
-          "Where possible, use these connections to identify internship opportunities and help students understand the different kinds of work available to them."
+          "I want to continue developing contacts with studios and cultural institutions that may be interested in working with graduate students.",
+          "Where opportunities emerge, I will share them with fellow students and use these conversations to clarify the kinds of work and experience involved."
         ],
         "status": "In development"
       },
       {
         "title": "Across departments",
         "text": [
-          "Explore opportunities to develop shared programming with other departments at Pfizer, particularly where students have overlapping interests."
+          "I would like to explore shared programming with other departments at Pfizer where interests overlap. This remains an area to develop."
         ],
         "status": "In development"
       }
     ],
     "closing": [
-      "I also see the series as a way of building our program. We have incredibly talented students, and I think the more opportunities we create for people in the industry to meet them and become familiar with their work, the better.",
-      "I want the New York design community to know our program and our students, just as I want our students to become more familiar with the people and practices around them.",
-      "Ideally, these relationships continue to build on one another. The series can become a way for students to make connections, for studios to get to know our program and for us to establish a stronger presence within the city.",
-      "This is what I would most like to develop next semester."
+      "I see organizing this series as part of my design practice. Selecting guests, shaping the format and designing the communication all influence who comes together and what can be discussed.",
+      "Working with fellow students gives that responsibility a particular focus. I want to make room for questions we share while bringing in approaches that may be less familiar.",
+      "The next step is to sustain these exchanges beyond individual events. Visits, return conversations and introductions can help people get to know one another’s work over time.",
+      "That is what I want to build through the series: ongoing connections between fellow designers and the wider New York design community."
     ]
   }
 };
