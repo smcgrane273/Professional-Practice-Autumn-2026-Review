@@ -1,0 +1,11 @@
+# Local snapshots, previews and machine-specific tooling
+.DS_Store
+.openai/
+source/
+reference/
+qa/
+tmp/
+output/*
+!output/pdf/
+output/pdf/*
+!output/pdf/Design in Practice - Continuous Review.pdf

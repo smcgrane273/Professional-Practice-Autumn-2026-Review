@@ -1,0 +1,56 @@
+/* Exact regions of the supplied sheet; no generated or redrawn character art. */
+.character-sprite{display:block;background-image:url('assets/illustrations/original-character-sheet.png');background-repeat:no-repeat;background-size:394px 870px;flex:none;transform-origin:bottom center;mix-blend-mode:multiply}
+.sprite-portfolio{width:104px;height:116px;background-position:-23px -169px}
+.sprite-camera{width:102px;height:121px;background-position:-271px -294px}
+.sprite-paper{width:98px;height:121px;background-position:-140px -601px}
+.sprite-backpack{width:104px;height:115px;background-position:-272px -170px}
+.sprite-sleep{width:110px;height:94px;background-position:-266px -490px}
+.character-scene{display:block;pointer-events:none;user-select:none;isolation:isolate}
+#introduction,#ahead,footer{position:relative}
+.arrival-lane{position:absolute;left:0;right:0;bottom:calc(var(--contents-height,50px) + 2px);height:67px;overflow:hidden}
+.character-walker{position:absolute;left:0;bottom:0;width:62px;height:67px;transform:translateX(-90px);visibility:hidden}
+.walker-scale{transform:scale(.55);transform-origin:top left;display:block}
+.character-walker.is-animating{visibility:visible;animation:cross-publication 8s steps(64,end) both}
+.character-walker.is-animating .character-sprite{animation:paper-step .52s steps(2,end) infinite}
+@keyframes cross-publication{from{transform:translateX(-90px)}to{transform:translateX(var(--travel,1000px))}}
+@keyframes paper-step{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -3px;rotate:2deg}}
+.photo-stack{position:relative}
+.camera-scene{position:absolute;right:4px;top:calc(100% + 2px);width:37px;height:43px}
+.camera-scene .character-sprite{transform:scale(.35);transform-origin:top left}
+.camera-scene.is-animating .character-sprite{animation:camera-click .85s steps(3,end) both}
+.camera-flash{position:absolute;left:23px;top:9px;width:9px;height:9px;border-radius:50%;background:#fff7b6;box-shadow:0 0 9px 3px #ffe85a;opacity:0}
+.camera-scene.is-animating .camera-flash{animation:shutter-glow .85s steps(1,end) both}
+@keyframes camera-click{0%,100%{transform:scale(.35) rotate(0)}35%,65%{transform:scale(.35) translateY(-4px) rotate(-4deg)}}
+@keyframes shutter-glow{0%,45%,65%,100%{opacity:0}50%,60%{opacity:.6}}
+.poster-scene{position:relative;width:145px;height:145px;align-self:start;justify-self:center;margin-top:8px}
+.poster-scene .character-sprite{position:absolute;left:0;bottom:0;transform:scale(.62);transform-origin:bottom left;z-index:2}
+.mini-board{position:absolute;right:0;top:0;width:65px;height:88px;border:1px solid #a5a5a5;background:#fafafa;transform:rotate(2deg)}
+.mini-board:before{content:'PFIZER';position:absolute;top:6px;left:6px;font:7px var(--font-sans);letter-spacing:.04em;color:#666}
+.mini-poster{position:absolute;left:9px;top:23px;width:45px;height:56px;background:#fff9bc;border:1px solid #222;padding:5px 3px;font:6px/1.15 var(--font-sans);transform:translate(-27px,37px) rotate(-12deg);opacity:0}
+.mini-poster:after{content:'*';display:block;font:20px/1 Georgia,serif;margin-top:6px}
+.poster-scene.is-animating .character-sprite{animation:pin-poster 2.4s steps(5,end) both}
+.poster-scene.is-animating .mini-poster{animation:place-poster 2.4s steps(6,end) both}
+.poster-scene.is-complete .mini-poster{transform:rotate(-3deg);opacity:1}
+@keyframes pin-poster{0%,100%{transform:scale(.62)}30%,65%{transform:translate(12px,-4px) scale(.62) rotate(5deg)}}
+@keyframes place-poster{0%,20%{opacity:0;transform:translate(-27px,37px) rotate(-12deg)}30%{opacity:1}75%,100%{opacity:1;transform:translate(0,0) rotate(-3deg)}}
+.departure-lane{position:absolute;bottom:4px;left:0;right:0;height:67px;overflow:hidden}
+.departure-lane .character-walker{left:0}
+.departure-lane .character-walker.is-animating{animation-duration:6s}
+.rest-scene{position:relative;width:85px;height:62px;margin:18px 0 0 auto}
+.rest-scene .character-sprite{transform:scale(.65);transform-origin:top left}
+.sleep-z{position:absolute;right:4px;top:0;font:italic 12px var(--font-serif);opacity:0}
+.rest-scene.is-animating .sleep-z{animation:quiet-z 1.8s steps(5,end) both}
+@keyframes quiet-z{0%,100%{opacity:0;transform:translate(0,0)}20%{opacity:.65}80%{opacity:.3;transform:translate(5px,-10px)}}
+@media(max-width:700px){.arrival-lane{height:46px}.arrival-lane .walker-scale{transform:scale(.38)}.arrival-lane .character-walker{height:45px}.poster-scene{width:52px;height:95px;justify-self:start;margin-left:-7px}.poster-scene .character-sprite{transform:scale(.35)}.mini-board{width:37px;height:53px;right:-4px}.mini-board:before{font-size:5px;top:3px;left:3px}.mini-poster{top:14px;left:5px;width:26px;height:33px;font-size:3.5px;padding:3px 2px}.mini-poster:after{font-size:12px;margin-top:2px}.poster-scene.is-animating .character-sprite{animation-name:pin-poster-small}.departure-lane{height:50px}.departure-lane .walker-scale{transform:scale(.4)}.departure-lane .character-walker{height:48px}}
+@keyframes pin-poster-small{0%,100%{transform:scale(.35)}30%,65%{transform:translate(4px,-3px) scale(.35) rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){.character-scene *{animation:none!important}.character-walker{visibility:visible;transform:none!important;left:15px}.camera-flash,.sleep-z{display:none!important}.mini-poster{opacity:1;transform:rotate(-3deg)}.departure-lane .character-walker{left:auto;right:15px}}
+@media print{.character-walker{visibility:visible;transform:none;left:0}.camera-flash,.sleep-z{display:none}.mini-poster{opacity:1;transform:none}}
+
+/* Visible snoring: gentle breathing and staggered rising letters. */
+.rest-scene{height:78px;margin-top:28px}
+.rest-scene.is-animating .character-sprite{animation:snore-breath 1.8s steps(6,end) 2}
+.rest-scene.is-animating .sleep-z{animation:snore-letter 2.4s steps(8,end) both}
+.rest-scene.is-animating .sleep-z-two{animation-delay:.6s;font-size:15px}
+.rest-scene.is-animating .sleep-z-three{animation-delay:1.2s;font-size:18px}
+@keyframes snore-breath{0%,100%{transform:scale(.65)}50%{transform:translateY(-2px) scale(.65,.675)}}
+@keyframes snore-letter{0%{opacity:0;transform:translate(-8px,4px) rotate(-8deg)}20%,65%{opacity:.8}100%{opacity:0;transform:translate(10px,-25px) rotate(8deg)}}

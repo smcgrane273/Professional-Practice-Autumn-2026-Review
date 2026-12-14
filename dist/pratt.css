@@ -1,0 +1,55 @@
+/* Selected foundations adapted from the supplied Pratt parent.css.
+   Full original stylesheets are retained in reference/pratt_css.
+   Fonts are served locally; the original editorial layout remains in style.css. */
+@font-face {
+  font-display: swap;
+  font-family: "Graphik";
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/Graphik-Regular-Web.woff2)
+    format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "TiemposText";
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/tiempos-text-regular.woff2)
+    format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "TiemposText";
+  font-style: italic;
+  font-weight: 400;
+  src: url(fonts/tiempos-text-regular-italic.woff2)
+    format("woff2");
+}
+:root {
+  --primary-bg: #ffffff;
+  --primary-text: #000000;
+  --primary-text-inverted: #ffffff;
+  --ink: var(--primary-text);
+  --paper: var(--primary-bg);
+  --font-sans: "Graphik", Arial, Helvetica, sans-serif;
+  --font-serif: "TiemposText", Georgia, "Times New Roman", serif;
+}
+body {
+  font-family: var(--font-sans);
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1 { letter-spacing: -0.05em; line-height: 1.1; }
+.fragment, .margin-note, .photo-center, .archive-intro {
+  font-family: var(--font-serif);
+}
+.second > .small, .third > .small { font-family: var(--font-sans); }
+dd { line-height: 1.55; }
+::selection { background: var(--primary-text); color: var(--primary-text-inverted); }
+@media (max-width: 700px) {
+  h1 { font-size: clamp(40px, 9.4vw, 66px); }
+}
