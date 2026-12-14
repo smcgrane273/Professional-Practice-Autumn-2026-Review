@@ -1,6 +1,6 @@
 # Design in Practice
 
-Autumn 2026 semester review of the Professional Practice Series at Pratt Institute, Graduate Communication Design.
+Autumn 2026 semester review of the Professional Practice Series at Pratt Institute, Graduate Communications Design.
 
 The website includes eight conversations, event posters and photographs, attendance estimates, informal student feedback, reflections and Spring 2027 plans. It uses the original illustrated characters, responsive layouts and reduced-motion support.
 

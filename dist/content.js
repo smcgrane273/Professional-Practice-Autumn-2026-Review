@@ -1,13 +1,13 @@
 window.REVIEW = {
   "source": "https://docs.google.com/document/d/1brhPwePW5Wg97NqzSTbZrk-fhqAhczczJO_BTkd0Q8k",
   "title": "Autumn 2026 / A semester in conversation",
-  "institution": "Pratt Institute + Graduate Communication Design",
+  "institution": "Pratt Institute + Graduate Communications Design",
   "schedule": "Wednesdays / 12–1 PM / Pfizer Commons",
   "question": "What does a design practice look like?",
   "intro": [
-    "The Professional Practice Series began two weeks into the semester as a project to bring designers, artists and publishers into conversation with fellow students. Organizing the series was the graduate assistantship: selecting guests, developing the format and designing the posters that gave each conversation a place within the series.",
-    "Beginning September 23, eight weekly gatherings brought together independent practitioners and people working in studios and cultural institutions. The selection reflected an interest in how design is practiced across different settings, from self-published books to brand strategy and institutional identities.",
-    "Open to the Graduate Communication Design program, the series made room to look at work together, ask specific questions and meet the people behind it. It was also a starting point for building ongoing relationships with the wider New York design community."
+    "The Professional Practice Series brings designers, artists and publishers into conversation with graduate Communications Design students. It creates a shared space to examine work, ask questions and explore the different ways a design practice can take shape.",
+    "Organized by a designer for fellow students, the series connects independent practice with work in studios and cultural institutions. Guest selection, open discussion and the chance to handle books, prints and working materials make the decisions behind a project part of the conversation.",
+    "The aim is to build ongoing relationships with the New York design community and give fellow students a role in shaping those exchanges. Each conversation is an opportunity to meet practitioners, discover other approaches and develop questions that can inform our own work."
   ],
   "archiveIntro": "Eight conversations with designers, artists and publishers.",
   "conversations": [
