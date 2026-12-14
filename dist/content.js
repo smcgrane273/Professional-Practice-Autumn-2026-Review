@@ -35,7 +35,8 @@ window.REVIEW = {
         }
       ],
       "bio": "Werkplaats Typografie is a small postgraduate graphic design program based in Arnhem, the Netherlands. Six students and program director Armand Mevis joined us while visiting New York for Printed Matter’s NY Art Book Fair at MoMA PS1.",
-      "bioSource": "https://werkplaatstypografie.org/"
+      "bioSource": "https://werkplaatstypografie.org/",
+      "attendance": 12
     },
     {
       "id": "nick",
@@ -61,7 +62,8 @@ window.REVIEW = {
         }
       ],
       "bio": "Nick Massarelli is a graphic designer, founder of Pharmacy Books and art director at Actual Source. His publishing practice develops through projects with artists, designers and friends.",
-      "bioSource": "https://nickmassarelli.com/"
+      "bioSource": "https://nickmassarelli.com/",
+      "attendance": 11
     },
     {
       "id": "jorge",
@@ -87,7 +89,8 @@ window.REVIEW = {
         }
       ],
       "bio": "Jorge Pardo is an artist whose work moves between sculpture, architecture, installation, furniture and design. His practice challenges conventional distinctions between artworks, functional objects and the spaces we inhabit.",
-      "bioSource": "https://www.petzel.com/artists/jorge-pardo"
+      "bioSource": "https://www.petzel.com/artists/jorge-pardo",
+      "attendance": 3
     },
     {
       "id": "nikita",
@@ -113,7 +116,8 @@ window.REVIEW = {
         }
       ],
       "bio": "Nikita Walia is a New York-based strategist and founder of BLANK, a creative company working across strategy, design and brand development.",
-      "bioSource": "https://drinkplink.com/blogs/news/plinkerview-with-nikita-walia"
+      "bioSource": "https://drinkplink.com/blogs/news/plinkerview-with-nikita-walia",
+      "attendance": 9
     },
     {
       "id": "ruxandra",
@@ -141,7 +145,8 @@ window.REVIEW = {
       ],
       "bio": "Ruxandra Duru is a designer whose work explores color through collecting, research, image-making and design. Alongside her independent practice, she works with color at Google.",
       "bioSource": "https://www.ruxandra-duru.com/about",
-      "bookSource": "https://draw-down.com/collections/books/products/pre-sale-three-color-combinations"
+      "bookSource": "https://draw-down.com/collections/books/products/pre-sale-three-color-combinations",
+      "attendance": 10
     },
     {
       "id": "daniel",
@@ -167,7 +172,8 @@ window.REVIEW = {
         }
       ],
       "bio": "Daniel Kent is Design Director at Pioneer Works, a Brooklyn-based cultural institution working across art, science, music and technology.",
-      "bioSource": "https://pioneerworks.org/staff"
+      "bioSource": "https://pioneerworks.org/staff",
+      "attendance": 18
     },
     {
       "id": "asha",
@@ -194,7 +200,8 @@ window.REVIEW = {
         }
       ],
       "bio": "Asha Schechter is an artist, writer and publisher working with images and information. He co-founded the design and publishing company Apogee Graphics with artist Laura Owens.",
-      "bioSource": "https://apogeegraphics.la/pages/about"
+      "bioSource": "https://apogeegraphics.la/pages/about",
+      "attendance": 4
     },
     {
       "id": "alisha",
@@ -220,22 +227,23 @@ window.REVIEW = {
         }
       ],
       "bio": "Alisha Kim Levin is Director of Communications at Van Alen Institute. She previously worked as Manager, Global Communications at the Guggenheim Museum.",
-      "bioSource": "https://www.vanalen.org/person/alisha-kim-levin/"
+      "bioSource": "https://www.vanalen.org/person/alisha-kim-levin/",
+      "attendance": 10
     }
   ],
   "stats": {
     "conversations": 8,
-    "average": 8,
+    "average": 10,
     "range": [
       3,
       18
     ],
     "typical": [
-      7,
+      9,
       12
     ],
-    "note": "Attendance varied throughout the semester. The Pioneer Works conversation drew the largest group, while the conversations with Asha Schechter and Jorge Pardo each drew approximately three students.",
-    "status": "Attendance estimates are based on observations throughout the semester, not formally collected data.",
+    "note": "Attendance varied throughout the semester. The Pioneer Works conversation drew the largest group, with approximately 18 students. Jorge Pardo drew approximately three students and Asha Schechter approximately four.",
+    "status": "Attendance figures are retrospective estimates for each conversation, not formally collected counts.",
     "durations": [
       {
         "label": "Presentations",
